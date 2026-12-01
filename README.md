@@ -1,2 +1,8 @@
-# Elixir-Releases
-Official Windows installers and update manifests for Elixir Pharmacy Management.
+# إكسير — إصدارات Windows
+
+إكسير تطبيق لإدارة الصيدليات على Windows. يضم هذا المستودع حزم التثبيت وبيانات التحديث.
+
+- [تحميل أحدث إصدار](https://github.com/ali-7x/Elixir-Releases/releases/latest)
+- حمّل ملفًا باسم Elixir-Setup مع رقم الإصدار واختر امتداد exe لتثبيت نسخة Windows x64.
+- إذا كانت هذه أول مرة تستخدم فيها التحديث التلقائي، ثبّت نسخة التأسيس الموقّعة مرة واحدة. في الإصدارات التالية، استخدم «التحقق من وجود تحديثات» من النافذة الرئيسية في إكسير.
+- ملف update.json مخصّص للتحقق التلقائي داخل إكسير. يحتوي على رقم الإصدار وبصمة التحقق من المثبّت.
